@@ -6,11 +6,7 @@ pipeline {
     BROWSER = 'chromium'
   }
 
-  options {
-    ansiColor('xterm')
-    timestamps()
-    buildDiscarder(logRotator(daysToKeepStr: '14', numToKeepStr: '10'))
-  }
+  
 
   stages {
     stage('Checkout') {
