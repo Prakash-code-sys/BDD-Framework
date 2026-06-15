@@ -52,11 +52,7 @@ pipeline {
     }
 
     stage('Archive Artifacts') {
-      post {
-        always {
-            
-        }
-      }
+      
       steps {
         archiveArtifacts artifacts: 'reports/**/*.json, screenshots/**/*.png, videos/**/*.webm', allowEmptyArchive: true
       }
